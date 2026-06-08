@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dtgrbu8h1qq6m"
+path="res://.godot/imported/player_vine_throw.wav-eb947dc4cb1127654b2014886c923271.sample"
+
+[deps]
+
+source_file="res://Music/PlayerSounds/abilities/vine grab/player_vine_throw.wav"
+dest_files=["res://.godot/imported/player_vine_throw.wav-eb947dc4cb1127654b2014886c923271.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

@@ -1,0 +1,19 @@
+[gd_scene load_steps=3 format=3 uid="uid://jp8yuu4s7jke"]
+
+[ext_resource type="Shader" uid="uid://bvy2bsws2kgg5" path="res://Scenes/Shaders/mist.gdshader" id="1_tghil"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_102ef"]
+shader = ExtResource("1_tghil")
+shader_parameter/fog_color = Color(0.8, 0.8, 0.8, 1)
+shader_parameter/max_alpha = 0.8
+shader_parameter/start_height = 0.1
+shader_parameter/noise_scale = 3.0000001392401203
+shader_parameter/scroll_speed = Vector2(0.2, -0.05)
+shader_parameter/noise_intensity = 1.0
+
+[node name="Mist" type="Node2D"]
+
+[node name="ColorRect" type="ColorRect" parent="."]
+material = SubResource("ShaderMaterial_102ef")
+offset_right = 1038.0
+offset_bottom = 278.0

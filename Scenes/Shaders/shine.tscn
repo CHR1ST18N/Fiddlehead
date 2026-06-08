@@ -1,0 +1,30 @@
+[gd_scene load_steps=3 format=3 uid="uid://c8o0bs54lqga8"]
+
+[ext_resource type="Shader" uid="uid://dd6cr3hhs7vu8" path="res://Scenes/Shaders/shine.gdshader" id="1_s3c18"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_8w8yi"]
+shader = ExtResource("1_s3c18")
+shader_parameter/shine_color = Color(1, 1, 0.5, 1)
+shader_parameter/max_strength = 1.0
+shader_parameter/radius_x = 0.5
+shader_parameter/radius_y = 0.62500002642762
+shader_parameter/edge_softness = 1.5
+shader_parameter/vertical_fade = 0.5
+shader_parameter/pulse_speed = 1.0
+shader_parameter/pulse_amplitude = 0.2
+shader_parameter/beam_count = 32.0
+shader_parameter/beam_width = 1.0
+shader_parameter/beam_intensity = 1.6310000774725
+shader_parameter/beam_speed_rot = 1.0
+shader_parameter/beam_speed_flow = 10.0
+shader_parameter/beam_radial_falloff = 3.200000152
+
+[node name="Shine" type="Node2D"]
+
+[node name="ColorRect" type="ColorRect" parent="."]
+z_index = -1
+material = SubResource("ShaderMaterial_8w8yi")
+offset_left = -87.0
+offset_right = -44.65367
+offset_bottom = 61.0
+scale = Vector2(4.1325893, 1)

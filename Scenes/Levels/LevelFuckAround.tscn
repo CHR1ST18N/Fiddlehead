@@ -1,0 +1,55 @@
+[gd_scene load_steps=6 format=3 uid="uid://fh1bur0av265"]
+
+[ext_resource type="Texture2D" uid="uid://b2oawb1kc3pi6" path="res://Art/Level3/Background/Clay_Background_5.png" id="1_jo6w5"]
+[ext_resource type="Texture2D" uid="uid://bbipwuhu3pbv8" path="res://Art/Level3/Background/Clay_Background_4_FINAL_FR.png" id="2_gkp0h"]
+[ext_resource type="Texture2D" uid="uid://denbhr8mwlm0k" path="res://Art/Level3/Background/Clay_Background_3.png" id="3_qt8bt"]
+[ext_resource type="Texture2D" uid="uid://dss856vx7rmo5" path="res://Art/Level3/Background/Clay_Background_2_NEW.png" id="4_h7lxh"]
+[ext_resource type="Texture2D" uid="uid://c47jivactbduc" path="res://Art/Level3/Background/Clay_Background_1.png" id="5_g0fht"]
+
+[node name="LevelFuckAround" type="Node2D"]
+
+[node name="Background" type="Node2D" parent="."]
+
+[node name="Layer5" type="Parallax2D" parent="Background"]
+scroll_scale = Vector2(1, 0.5)
+repeat_size = Vector2(0, 6480)
+repeat_times = 3
+
+[node name="Sprite2D" type="Sprite2D" parent="Background/Layer5"]
+position = Vector2(960, 0)
+texture = ExtResource("1_jo6w5")
+
+[node name="Layer4" type="Parallax2D" parent="Background"]
+scroll_scale = Vector2(1, 0.6)
+repeat_size = Vector2(0, 3000)
+repeat_times = 4
+
+[node name="Sprite2D" type="Sprite2D" parent="Background/Layer4"]
+position = Vector2(960, 0)
+texture = ExtResource("2_gkp0h")
+
+[node name="Layer3" type="Parallax2D" parent="Background"]
+scroll_scale = Vector2(1, 0.7)
+repeat_size = Vector2(0, 3240)
+repeat_times = 3
+
+[node name="Sprite2D" type="Sprite2D" parent="Background/Layer3"]
+position = Vector2(960, 0)
+texture = ExtResource("3_qt8bt")
+
+[node name="Layer2" type="Parallax2D" parent="Background"]
+scroll_scale = Vector2(1, 0.8)
+repeat_size = Vector2(0, 3240)
+repeat_times = 3
+
+[node name="Sprite2D" type="Sprite2D" parent="Background/Layer2"]
+position = Vector2(960, 0)
+texture = ExtResource("4_h7lxh")
+
+[node name="Layer1" type="Parallax2D" parent="Background"]
+repeat_size = Vector2(0, 3240)
+repeat_times = 3
+
+[node name="Sprite2D" type="Sprite2D" parent="Background/Layer1"]
+position = Vector2(960, 0)
+texture = ExtResource("5_g0fht")

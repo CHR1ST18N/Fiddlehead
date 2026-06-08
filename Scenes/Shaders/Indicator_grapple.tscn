@@ -1,0 +1,24 @@
+[gd_scene load_steps=3 format=3 uid="uid://cmr5pniwfdop"]
+
+[ext_resource type="Shader" uid="uid://k6imamudtr80" path="res://Scenes/Shaders/Indicator_grapple.gdshader" id="1_el8aa"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_i7g4v"]
+shader = ExtResource("1_el8aa")
+shader_parameter/light_color = Color(1, 0.95, 0.7, 1)
+shader_parameter/radius = 0.4
+shader_parameter/softness = 0.3
+shader_parameter/center = Vector2(0.5, 0.5)
+
+[node name="IndicatorGrapple" type="ColorRect"]
+z_index = -2
+z_as_relative = false
+material = SubResource("ShaderMaterial_i7g4v")
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_right = 115.0
+offset_bottom = 115.0
+grow_horizontal = 2
+grow_vertical = 2

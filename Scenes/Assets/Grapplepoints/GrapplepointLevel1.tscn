@@ -1,0 +1,20 @@
+[gd_scene load_steps=3 format=3 uid="uid://d1gh388lux43e"]
+
+[ext_resource type="Texture2D" uid="uid://q0c4e7et2j3s" path="res://Art/Level1/Geometry/Bedrock_(1).png" id="1_5i1xd"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tre3a"]
+size = Vector2(225.5, 335)
+
+[node name="GrapplepointLevel1" type="Marker2D"]
+
+[node name="Area2D" type="Area2D" parent="." groups=["grapple_block"]]
+collision_layer = 16
+collision_mask = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+scale = Vector2(2, 2)
+shape = SubResource("RectangleShape2D_tre3a")
+
+[node name="Sprite2D2" type="Sprite2D" parent="."]
+z_index = -2
+texture = ExtResource("1_5i1xd")

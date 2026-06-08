@@ -1,0 +1,21 @@
+[gd_scene load_steps=3 format=3 uid="uid://dgntdx3qse5os"]
+
+[ext_resource type="Texture2D" uid="uid://bghwwohkau68e" path="res://Art/Level4/Geometry/Topsoil_(4).png" id="1_rd8ey"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_youpo"]
+size = Vector2(226, 335)
+
+[node name="GrapplepointLevel4" type="Marker2D"]
+z_index = -2
+
+[node name="Area2D" type="Area2D" parent="." groups=["grapple_block"]]
+scale = Vector2(2, 2)
+collision_layer = 16
+collision_mask = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+shape = SubResource("RectangleShape2D_youpo")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(2, 2)
+texture = ExtResource("1_rd8ey")

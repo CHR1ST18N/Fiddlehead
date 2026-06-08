@@ -1,0 +1,22 @@
+[gd_scene load_steps=4 format=3 uid="uid://701jomg1l1gt"]
+
+[ext_resource type="Texture2D" uid="uid://bbvho6vd4r1go" path="res://Art/Other/Water_Drop.png" id="1_5lylh"]
+[ext_resource type="Script" uid="uid://dctc0266lypvm" path="res://Scripts/waterdrop.gd" id="1_k6bw4"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_k6bw4"]
+size = Vector2(40, 33.566)
+
+[node name="Waterdrop" type="Node2D"]
+script = ExtResource("1_k6bw4")
+
+[node name="Area2D" type="Area2D" parent="." groups=["waterdrop"]]
+collision_layer = 128
+collision_mask = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(8, 18)
+scale = Vector2(3.89924, -12.810679)
+shape = SubResource("RectangleShape2D_k6bw4")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_5lylh")

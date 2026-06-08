@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://ol6fsgousb3v"
+path="res://.godot/imported/2. subsoil_Explore.mp3-2ba8b939f20329d21e66dbc5f238f861.mp3str"
+
+[deps]
+
+source_file="res://Music/Level2/2. subsoil_Explore.mp3"
+dest_files=["res://.godot/imported/2. subsoil_Explore.mp3-2ba8b939f20329d21e66dbc5f238f861.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

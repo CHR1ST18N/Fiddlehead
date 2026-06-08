@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://p44jmvxil38q"]
+
+[ext_resource type="Script" uid="uid://csrxxafasxpvy" path="res://Scenes/Enemies/attack_area.gd" id="1_o7ha5"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_35bbl"]
+size = Vector2(532, 337)
+
+[node name="AttackArea" type="Area2D" groups=["AttackArea"]]
+script = ExtResource("1_o7ha5")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_35bbl")
+debug_color = Color(1, 0, 0, 0.41960785)

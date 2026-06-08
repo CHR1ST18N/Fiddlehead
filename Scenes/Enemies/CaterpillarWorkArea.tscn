@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://onhnydlli0hv"]
+
+[ext_resource type="Script" uid="uid://d421wrb6brbs" path="res://Scenes/Enemies/caterpillar_work_area.gd" id="1_1w1bt"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8rdw1"]
+size = Vector2(406, 247)
+
+[node name="CaterpillarWorkArea" type="Area2D" groups=["AttackArea"]]
+script = ExtResource("1_1w1bt")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_8rdw1")
+debug_color = Color(0.7447256, 0.46383673, 9.62615e-07, 0.41960785)

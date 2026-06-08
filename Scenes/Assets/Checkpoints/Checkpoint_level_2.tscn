@@ -1,0 +1,75 @@
+[gd_scene load_steps=12 format=3 uid="uid://b185v1j188oa7"]
+
+[ext_resource type="Script" uid="uid://bdcr6rdp6fb15" path="res://Scripts/checkpoint.gd" id="1_twvrj"]
+[ext_resource type="Texture2D" uid="uid://wgay8t5214me" path="res://Art/Level3/Checkpoint/Checkpoint_Subsoil_Back.PNG" id="3_45iew"]
+[ext_resource type="Texture2D" uid="uid://byhxjql7cd2vb" path="res://Art/Level3/Checkpoint/Checkpoint_Subsoil_Mid.PNG" id="4_kehty"]
+[ext_resource type="Texture2D" uid="uid://bk5r6hgf5g2gk" path="res://Art/Level3/Checkpoint/Checkpoint_Subsoil_Front.PNG" id="5_csfsy"]
+[ext_resource type="Shader" uid="uid://bituwos3dhn8s" path="res://Scenes/Shaders/Checkpoint_level_2.gdshader" id="6_nyd78"]
+[ext_resource type="Texture2D" uid="uid://ccqnxyp7wpxot" path="res://Art/Tutorials/Tutorial_Return.png" id="7_q5b7o"]
+[ext_resource type="AudioStream" uid="uid://tqw6iwl3e8bn" path="res://Music/Checkpoint/checkpoint.wav" id="8_45iew"]
+[ext_resource type="Shader" uid="uid://3rs1cdv8ymlr" path="res://Scenes/Shaders/checkpoint.gdshader" id="9_kehty"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rvdls"]
+size = Vector2(89.880905, 105.679276)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_gbp5n"]
+shader = ExtResource("6_nyd78")
+shader_parameter/light_color = Color(1, 0.9490196, 1, 0.5019608)
+shader_parameter/radius = 0.4
+shader_parameter/center = Vector2(0.5, 0.5)
+shader_parameter/speed = 1.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_csfsy"]
+shader = ExtResource("9_kehty")
+shader_parameter/spawn_enabled = true
+shader_parameter/fade_start = 5.0
+shader_parameter/fade_duration = 3.0
+
+[node name="Checkpoint_level_2" type="Area2D" groups=["Checkpoints"]]
+script = ExtResource("1_twvrj")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-10.500015, 0.02109623)
+scale = Vector2(12.506783, 7.3622966)
+shape = SubResource("RectangleShape2D_rvdls")
+
+[node name="back" type="Sprite2D" parent="."]
+texture = ExtResource("3_45iew")
+
+[node name="mid" type="Sprite2D" parent="."]
+texture = ExtResource("4_kehty")
+
+[node name="front" type="Sprite2D" parent="."]
+texture = ExtResource("5_csfsy")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+z_index = -1
+material = SubResource("ShaderMaterial_gbp5n")
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -277.0
+offset_top = -462.0
+offset_right = 274.0
+offset_bottom = 47.0
+grow_horizontal = 2
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(0, -1000)
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("7_q5b7o")
+
+[node name="Sound" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("8_45iew")
+volume_db = 14.0
+bus = &"SFX"
+
+[node name="Checkpoint" type="ColorRect" parent="."]
+material = SubResource("ShaderMaterial_csfsy")
+offset_left = -285.0
+offset_top = -117.0
+offset_right = 263.0
+offset_bottom = 393.0
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

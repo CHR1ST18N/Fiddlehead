@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://nxar7mxseo1v"
+path="res://.godot/imported/old caterpillar_pound.wav-7274774483cf0a45a6d63039cb4f529e.sample"
+
+[deps]
+
+source_file="res://Music/Enemies/Caterpillar/old caterpillar_pound.wav"
+dest_files=["res://.godot/imported/old caterpillar_pound.wav-7274774483cf0a45a6d63039cb4f529e.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

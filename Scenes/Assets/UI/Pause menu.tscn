@@ -1,0 +1,239 @@
+[gd_scene load_steps=26 format=3 uid="uid://dhi5cydmnyugk"]
+
+[ext_resource type="Script" uid="uid://c1iwr41c0mew4" path="res://Scenes/Assets/UI/pause_menu.gd" id="1_p2jfo"]
+[ext_resource type="Script" uid="uid://c3j1r0p31dohd" path="res://Scenes/Assets/UI/row.gd" id="2_tsaii"]
+[ext_resource type="FontFile" uid="uid://da8ukep17rrnt" path="res://Scenes/Assets/UI/Domus_Extrabold.otf" id="3_rwvty"]
+[ext_resource type="Script" uid="uid://bagktqcmfymf3" path="res://Scenes/Assets/UI/row2.gd" id="4_dffhb"]
+[ext_resource type="Script" uid="uid://cot5hs7k8jy0" path="res://Scenes/Assets/UI/row3.gd" id="5_sje7m"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_tsaii"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_dffhb"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_sje7m"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_47nf5"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_m74eq"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_jusx4"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_2natq"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_m2mxu"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_eicud"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_inayb"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_q1u17"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_igstc"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_vqpth"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_tefd7"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_snqf1"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_aaeti"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_osrga"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_p1rm1"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_e3nww"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_dmi0k"]
+
+[node name="PauseMenu" type="CanvasLayer"]
+process_mode = 3
+script = ExtResource("1_p2jfo")
+
+[node name="Dim" type="ColorRect" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.5019608)
+
+[node name="MainPanel" type="PanelContainer" parent="."]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -122.0
+offset_top = -54.5
+offset_right = 122.0
+offset_bottom = 54.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxEmpty_tsaii")
+
+[node name="VBox" type="VBoxContainer" parent="MainPanel"]
+layout_mode = 2
+alignment = 1
+
+[node name="Row" type="HBoxContainer" parent="MainPanel/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 15
+alignment = 1
+script = ExtResource("2_tsaii")
+
+[node name="R" type="Label" parent="MainPanel/VBox/Row"]
+visible = false
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_rwvty")
+theme_override_font_sizes/font_size = 50
+text = ">"
+
+[node name="ContinueButton" type="Button" parent="MainPanel/VBox/Row"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_rwvty")
+theme_override_font_sizes/font_size = 50
+theme_override_styles/normal = SubResource("StyleBoxEmpty_dffhb")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_sje7m")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_47nf5")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_m74eq")
+text = "Continue"
+flat = true
+
+[node name="L" type="Label" parent="MainPanel/VBox/Row"]
+visible = false
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_rwvty")
+theme_override_font_sizes/font_size = 50
+text = "<"
+
+[node name="Row2" type="HBoxContainer" parent="MainPanel/VBox"]
+layout_mode = 2
+alignment = 1
+script = ExtResource("4_dffhb")
+
+[node name="L" type="Label" parent="MainPanel/VBox/Row2"]
+visible = false
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_rwvty")
+theme_override_font_sizes/font_size = 50
+text = ">"
+
+[node name="SettingsButton" type="Button" parent="MainPanel/VBox/Row2"]
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_fonts/font = ExtResource("3_rwvty")
+theme_override_font_sizes/font_size = 50
+theme_override_styles/normal = SubResource("StyleBoxEmpty_jusx4")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_2natq")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_m2mxu")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_eicud")
+text = "Options"
+flat = true
+
+[node name="R" type="Label" parent="MainPanel/VBox/Row2"]
+visible = false
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_rwvty")
+theme_override_font_sizes/font_size = 50
+text = "<"
+
+[node name="Row3" type="HBoxContainer" parent="MainPanel/VBox"]
+layout_mode = 2
+alignment = 1
+script = ExtResource("5_sje7m")
+
+[node name="L" type="Label" parent="MainPanel/VBox/Row3"]
+visible = false
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_rwvty")
+theme_override_font_sizes/font_size = 50
+text = ">"
+
+[node name="BackButton" type="Button" parent="MainPanel/VBox/Row3"]
+layout_mode = 2
+size_flags_vertical = 8
+theme_override_fonts/font = ExtResource("3_rwvty")
+theme_override_font_sizes/font_size = 50
+theme_override_styles/normal = SubResource("StyleBoxEmpty_inayb")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_q1u17")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_igstc")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_vqpth")
+text = "Back to Menu"
+flat = true
+
+[node name="R" type="Label" parent="MainPanel/VBox/Row3"]
+visible = false
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_rwvty")
+theme_override_font_sizes/font_size = 50
+text = "<"
+
+[node name="SettingsPanel" type="PanelContainer" parent="."]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -370.0
+offset_top = -246.0
+offset_right = 357.0
+offset_bottom = 233.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxEmpty_tefd7")
+
+[node name="VBox" type="VBoxContainer" parent="SettingsPanel"]
+layout_mode = 2
+theme_override_constants/separation = 7
+
+[node name="Title" type="Label" parent="SettingsPanel/VBox"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_rwvty")
+theme_override_font_sizes/font_size = 40
+theme_override_styles/focus = SubResource("StyleBoxEmpty_snqf1")
+text = "Settings"
+horizontal_alignment = 1
+
+[node name="Label2" type="Label" parent="SettingsPanel/VBox"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_rwvty")
+theme_override_font_sizes/font_size = 40
+text = "Fullscreen"
+
+[node name="Fullscreen" type="CheckBox" parent="SettingsPanel/VBox/Label2"]
+layout_mode = 0
+offset_left = 256.0
+offset_top = 28.0
+offset_right = 280.0
+offset_bottom = 52.0
+theme_override_fonts/font = ExtResource("3_rwvty")
+theme_override_font_sizes/font_size = 40
+
+[node name="Label" type="Label" parent="SettingsPanel/VBox"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_rwvty")
+theme_override_font_sizes/font_size = 40
+text = "Master Volume"
+
+[node name="Volume" type="HSlider" parent="SettingsPanel/VBox/Label"]
+layout_mode = 0
+offset_left = 359.0
+offset_top = 30.0
+offset_right = 680.0
+offset_bottom = 46.0
+value = 50.0
+rounded = true
+ticks_position = 2
+
+[node name="BackFromSettings" type="Button" parent="SettingsPanel/VBox"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_rwvty")
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxEmpty_aaeti")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_osrga")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_p1rm1")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_e3nww")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_dmi0k")
+text = "Back"

@@ -1,0 +1,74 @@
+[gd_scene load_steps=9 format=3 uid="uid://22xe32lplccv"]
+
+[ext_resource type="Script" uid="uid://cjvbu8sw3ou0u" path="res://Scripts/intro_cutscene.gd" id="1_485iv"]
+[ext_resource type="AudioStream" uid="uid://bfd03pkrsdymx" path="res://Music/Intro/intro_wistful.mp3" id="2_ln4th"]
+[ext_resource type="VideoStream" uid="uid://c205jqje1xw1s" path="res://Art/intro/INTRO-QUALITY.ogv" id="2_rqx6e"]
+[ext_resource type="Shader" uid="uid://sf0dusljfc0a" path="res://Scenes/Shaders/Fading.gdshader" id="4_0a3wy"]
+[ext_resource type="AudioStream" uid="uid://dcj6dvq5kuxo6" path="res://Music/Intro/crow.wav" id="5_jnk2l"]
+[ext_resource type="FontFile" uid="uid://da8ukep17rrnt" path="res://Scenes/Assets/UI/Domus_Extrabold.otf" id="6_rqx6e"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_jnk2l"]
+shader = ExtResource("4_0a3wy")
+shader_parameter/fade = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_0a3wy"]
+shader = ExtResource("4_0a3wy")
+shader_parameter/fade = 1.0
+
+[node name="IntroCutscene" type="Node2D"]
+script = ExtResource("1_485iv")
+
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="."]
+offset_right = 1924.0
+offset_bottom = 1082.0
+stream = ExtResource("2_rqx6e")
+volume_db = -10.0
+autoplay = true
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("2_ln4th")
+
+[node name="AudioStreamPlayer2D2" type="AudioStreamPlayer" parent="."]
+volume_db = 10.0
+
+[node name="Death" type="ColorRect" parent="."]
+z_index = 12
+material = SubResource("ShaderMaterial_jnk2l")
+offset_left = -338.0
+offset_top = -388.0
+offset_right = 2662.0
+offset_bottom = 1612.0
+color = Color(0, 0, 0, 1)
+
+[node name="ColorRect" type="ColorRect" parent="."]
+visible = false
+z_index = 4
+material = SubResource("ShaderMaterial_0a3wy")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -293.0
+offset_top = -847.0
+offset_right = 2207.0
+offset_bottom = 3153.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="SFX" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("5_jnk2l")
+bus = &"SFX"
+
+[node name="Label" type="Label" parent="."]
+offset_left = 1696.0
+offset_top = 988.0
+offset_right = 1894.0
+offset_bottom = 1063.0
+theme_override_fonts/font = ExtResource("6_rqx6e")
+theme_override_font_sizes/font_size = 20
+text = "Hold to skip 
+"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="finished" from="VideoStreamPlayer" to="." method="_on_video_stream_player_finished"]

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cb3skafx71ah1"
+path="res://.godot/imported/4. topsoil_Imminent Ascension.mp3-abd2f909e36db4b40527e90490329c5e.mp3str"
+
+[deps]
+
+source_file="res://Music/Level4/4. topsoil_Imminent Ascension.mp3"
+dest_files=["res://.godot/imported/4. topsoil_Imminent Ascension.mp3-abd2f909e36db4b40527e90490329c5e.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

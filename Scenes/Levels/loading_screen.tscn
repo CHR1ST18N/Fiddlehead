@@ -1,0 +1,52 @@
+[gd_scene load_steps=6 format=3 uid="uid://dtbdooc0jq8j6"]
+
+[ext_resource type="Script" uid="uid://hrcjh2vxykic" path="res://Scripts/loading_screen.gd" id="1_8stx3"]
+[ext_resource type="Shader" uid="uid://sf0dusljfc0a" path="res://Scenes/Shaders/Fading.gdshader" id="2_jt311"]
+[ext_resource type="Texture2D" uid="uid://7rhripyux6ku" path="res://Art/loading_screen/Loading_Icon_Leaf.png" id="3_bciov"]
+[ext_resource type="Texture2D" uid="uid://ekhotjg43csc" path="res://Art/loading_screen/Loading_Icon_Leaf_NEW.png" id="4_ufvcu"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_twuie"]
+shader = ExtResource("2_jt311")
+shader_parameter/fade = 0.0
+
+[node name="LoadingScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_8stx3")
+
+[node name="progress_number" type="Label" parent="."]
+layout_mode = 0
+offset_left = 898.0
+offset_top = 555.0
+offset_right = 933.5
+offset_bottom = 578.0
+scale = Vector2(2, 2)
+text = "0"
+
+[node name="loading_sounds" type="AudioStreamPlayer" parent="."]
+
+[node name="ColorRect" type="ColorRect" parent="."]
+material = SubResource("ShaderMaterial_twuie")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 2000.0
+offset_bottom = 1300.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Node2D" type="Node2D" parent="."]
+position = Vector2(52, 40)
+
+[node name="fiddle" type="Sprite2D" parent="Node2D"]
+z_index = 1
+position = Vector2(1692, 844.00006)
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("4_ufvcu")
+
+[node name="leaf" type="Sprite2D" parent="Node2D"]
+z_index = 1
+position = Vector2(1665, 871)
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("3_bciov")
